@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Armes Meta Warzone</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Roboto&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">Accueil</a> |
+            <a href="armes.html">Armes</a> |
+            <a href="comparisons.html">Comparaisons</a> |
+            <a href="about.html">À propos</a> |
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Liste des Armes Meta</h1>
+        <section id="filtres">
+            <label>Recherche : <input type="text" id="search" placeholder="Rechercher une arme..."></label>
+            <label>Jeu :
+                <select id="filter-jeu">
+                    <option value="all">Tous</option>
+                    <option value="Black Ops 6">Black Ops 6</option>
+                    <option value="Black Ops 7">Black Ops 7</option>
+                    <option value="Modern Warfare 3">Modern Warfare 3</option>
+                    <option value="Modern Warfare 2">Modern Warfare 2</option>
+                </select>
+            </label>
+            <label>Type :
+                <select id="filter-type">
+                    <option value="all">Tous</option>
+                    <option value="Assault Rifle">Assault Rifle</option>
+                    <option value="SMG">SMG</option>
+                    <option value="Sniper">Sniper</option>
+                    <option value="LMG">LMG</option>
+                    <option value="Shotgun">Shotgun</option>
+                    <option value="Pistol">Pistol</option>
+                </select>
+            </label>
+        </section>
+        <div id="armes-list"></div>
+    </main>
+    <footer>
+        <p>&copy; 2026 Warzone Meta Armes</p>
+    </footer>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

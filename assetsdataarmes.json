@@ -1,0 +1,43 @@
+[
+  /* — AR: Black Ops 6 — */
+  { "nom": "XM4", "jeu": "Black Ops 6", "type": "Assault Rifle", "degats": "32", "cadence": "750", "portee": "45", "image": "", "accessoires": [], "meta": "A Tier", "description": "Bon fusil polyvalent, facile à contrôler pour engagements moyenne portée." },
+  { "nom": "AK-74", "jeu": "Black Ops 6", "type": "Assault Rifle", "degats": "", "cadence": "", "portee": "", "image": "", "accessoires": [], "meta": "", "description": "" },
+  { "nom": "AMES 85", "jeu": "Black Ops 6", "type": "Assault Rifle", "degats": "", "cadence": "", "portee": "", "image": "", "accessoires": [], "meta": "", "description": "" },
+  { "nom": "Goblin Mk2", "jeu": "Black Ops 6", "type": "Assault Rifle", "degats": "", "cadence": "", "portee": "", "image": "", "accessoires": [], "meta": "", "description": "" },
+  { "nom": "GPR 91", "jeu": "Black Ops 6", "type": "Assault Rifle", "degats": "", "cadence": "", "portee": "", "image": "", "accessoires": [], "meta": "", "description": "" },
+
+  /* — AR: Black Ops 7 — */
+  { "nom": "M15 MOD 0", "jeu": "Black Ops 7", "type": "Assault Rifle", "degats": "", "cadence": "", "portee": "", "image": "", "accessoires": [], "meta": "", "description": "" },
+  { "nom": "MXR-17", "jeu": "Black Ops 7", "type": "Assault Rifle", "degats": "", "cadence": "", "portee": "", "image": "", "accessoires": [], "meta": "", "description": "" },
+  { "nom": "PEACEKEEPER MK1", "jeu": "Black Ops 7", "type": "Assault Rifle", "degats": "", "cadence": "", "portee": "", "image": "", "accessoires": [], "meta": "", "description": "" },
+  { "nom": "X9 MAVERICK", "jeu": "Black Ops 7", "type": "Assault Rifle", "degats": "", "cadence": "", "portee": "", "image": "", "accessoires": [], "meta": "", "description": "" },
+  { "nom": "DS20 MIRAGE", "jeu": "Black Ops 7", "type": "Assault Rifle", "degats": "", "cadence": "", "portee": "", "image": "", "accessoires": [], "meta": "", "description": "" },
+  { "nom": "AK-27", "jeu": "Black Ops 7", "type": "Assault Rifle", "degats": "", "cadence": "", "portee": "", "image": "", "accessoires": [], "meta": "", "description": "" },
+
+  /* — AR: Modern Warfare 3 & 2 — */
+  { "nom": "SVA 545", "jeu": "Modern Warfare 3", "type": "Assault Rifle", "degats": "", "cadence": "", "portee": "", "image": "", "accessoires": [], "meta": "", "description": "" },
+  { "nom": "MTZ-556", "jeu": "Modern Warfare 3", "type": "Assault Rifle", "degats": "", "cadence": "", "portee": "", "image": "", "accessoires": [], "meta": "", "description": "" },
+  { "nom": "Holger 556", "jeu": "Modern Warfare 3", "type": "Assault Rifle", "degats": "", "cadence": "", "portee": "", "image": "", "accessoires": [], "meta": "", "description": "" },
+  { "nom": "MCW", "jeu": "Modern Warfare 3", "type": "Assault Rifle", "degats": "", "cadence": "", "portee": "", "image": "", "accessoires": [], "meta": "", "description": "" },
+  { "nom": "DG-58", "jeu": "Modern Warfare 3", "type": "Assault Rifle", "degats": "", "cadence": "", "portee": "", "image": "", "accessoires": [], "meta": "", "description": "" },
+
+  /* — SMG: Black Ops 6 — */
+  { "nom": "C9", "jeu": "Black Ops 6", "type": "SMG", "degats": "", "cadence": "", "portee": "", "image": "", "accessoires": [], "meta": "", "description": "" },
+  { "nom": "Jackal PDW", "jeu": "Black Ops 6", "type": "SMG", "degats": "", "cadence": "", "portee": "", "image": "", "accessoires": [], "meta": "", "description": "" },
+  { "nom": "Tanto .22", "jeu": "Black Ops 6", "type": "SMG", "degats": "", "cadence": "", "portee": "", "image": "", "accessoires": [], "meta": "", "description": "" },
+  { "nom": "PP-919", "jeu": "Black Ops 6", "type": "SMG", "degats": "", "cadence": "", "portee": "", "image": "", "accessoires": [], "meta": "", "description": "" },
+  { "nom": "AS VAL", "jeu": "Black Ops 6", "type": "SMG", "degats": "", "cadence": "", "portee": "", "image": "", "accessoires": [], "meta": "", "description": "" },
+
+  /* — SMG: Black Ops 7 — */
+  { "nom": "RYDEN 45K", "jeu": "Black Ops 7", "type": "SMG", "degats": "", "cadence": "", "portee": "", "image": "", "accessoires": [], "meta": "", "description": "" },
+  { "nom": "DRAVEC 45", "jeu": "Black Ops 7", "type": "SMG", "degats": "", "cadence": "", "portee": "", "image": "", "accessoires": [], "meta": "", "description": "" },
+  { "nom": "RAZOR 9MM", "jeu": "Black Ops 7", "type": "SMG", "degats": "", "cadence": "", "portee": "", "image": "", "accessoires": [], "meta": "", "description": "" },
+  { "nom": "CARBON 57", "jeu": "Black Ops 7", "type": "SMG", "degats": "", "cadence": "", "portee": "", "image": "", "accessoires": [], "meta": "", "description": "" },
+  { "nom": "MPC-25", "jeu": "Black Ops 7", "type": "SMG", "degats": "", "cadence": "", "portee": "", "image": "", "accessoires": [], "meta": "", "description": "" },
+
+  /* — SMG: Modern Warfare 3 & 2 — */
+  { "nom": "Rival-9", "jeu": "Modern Warfare 3", "type": "SMG", "degats": "", "cadence": "", "portee": "", "image": "", "accessoires": [], "meta": "", "description": "" },
+  { "nom": "AMR9", "jeu": "Modern Warfare 3", "type": "SMG", "degats": "", "cadence": "", "portee": "", "image": "", "accessoires": [], "meta": "", "description": "" },
+  { "nom": "Striker", "jeu": "Modern Warfare 3", "type": "SMG", "degats": "", "cadence": "", "portee": "", "image": "", "accessoires": [], "meta": "", "description": "" },
+  { "nom": "WSP Swarm", "jeu": "Modern Warfare 3", "type": "SMG", "degats": "", "cadence": "", "portee": "", "image": "", "accessoires": [], "meta": "", "description": "" }
+]
